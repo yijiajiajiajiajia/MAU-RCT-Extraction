@@ -86,7 +86,7 @@ The pipeline produces:
 
 ## Dataset Notes
 
-* **Gold Standard**: Curated extraction targets used for evaluation.
+* **Gold Standard**: Curated extraction targets used for evaluation. Three corrections were made after submission (2026-11-29): (1) text3-5: publication year changed from 2024 to 2022 (Toesca et al., Ann Surg 2022;276:11-19); (2) text4-52 removed: its source file was a second copy of the text4-51 article (Simon et al., 1978), so the trial was counted twice; its TXT, model outputs and gold standard are removed, leaving 87 trials (psychiatry: 43); (3) text7-7: the gold standard file held the content of another article (text6-13) and was replaced with a gold standard extracted from the text7-7 article (Piqueras et al., J Rehabil Med 2013;45:392-396).
 * **Original PDF and Processed TXT**: Processed text files used by the extraction pipeline. Despite the legacy folder name, publisher article PDFs are not distributed in this repository.
 * **Excel & JSON Results**: Structured model outputs with or without source evidence.
 * **API key**: No API key is committed. Users must provide their own key through environment variables.
