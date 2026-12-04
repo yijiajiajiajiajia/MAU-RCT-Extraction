@@ -1038,7 +1038,7 @@
           "sd": null,
           "median": null,
           "iqr": null,
-          "event_count": 2,
+          "event_count": null,
           "total_count": 3,
           "participants_analyzed": 3,
           "mean_ci_lower": null,
