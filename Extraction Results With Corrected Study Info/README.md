@@ -6,7 +6,7 @@ This folder is a full copy of the model extraction results, in the same dataset 
 - `Excel File of Results Including Source` (95 files)
 - `Results in JSON Format` (95 files)
 
-Only the cells listed in `corrected_cells.csv` are different from the original. Each was checked against the article (page images for scanned papers) and set to what the article prints (or emptied when the article does not print a value). The same 246 corrections are made in all three formats (one of them has no place in the JSON file, see the notes); the files without a correction are the same as the original.
+Only the cells listed in `corrected_cells.csv` are different from the original. Each was checked against the article (page images for scanned papers) and set to what the article prints (or emptied when the article does not print a value). The same 249 corrections are made in all three formats (one of them has no place in the JSON file, see the notes); the files without a correction are the same as the original.
 
 In the files with source, the `_source` cell next to a corrected value now starts with `[Corrected]` and says where the article prints the value.
 
@@ -25,7 +25,7 @@ Not changed: text3-1 journal and text4-16 year, because the article does not pri
 - Sex counts: text4-16, text4-50 (values were in the wrong arm or wrong).
 - Age: text4-14 (two arms swapped), text4-35 (43.7 and 43.3 instead of 'mid-40s'), text4-40 (43.7), text4-50 (ages in the wrong arm), text6-4 (47), text6-7 (58), text6-12 (60.5 and 60.3), text7-1 (65.4 and 65.1).
 
-## Atomic_Outcomes: 174 cells in 18 files
+## Atomic_Outcomes: 177 cells in 19 files
 
 - text5-1 (66 cells): deaths, relative risks, confidence intervals and P values by cause now match Table 3; the women rows use 326 and 323 as the denominator.
 - text4-28 (32 cells): denominators now match the n/N printed in Table 4 (number assessed for each outcome, not the arm size).
@@ -40,6 +40,7 @@ Not changed: text3-1 journal and text4-16 year, because the article does not pri
 - text4-13 (3 cells): quetiapine fasting glucose row now holds the change at the LOCF endpoint (-0.06 ± 1.08) that its P value 0.228 belongs to; the time point label is changed from baseline to the endpoint.
 - text4-25 (17 cells): relapse rows use the arm sizes of Table 1 (Drug Alone 97, Placebo Alone 87, Placebo + MRT 95). The model output has fewer relapse rows than the gold standard, so the rows were matched by arm and time window. The relapse count 31 in the Drug Alone row is emptied because the article prints only relapse percentages, not the number of patients.
 - text3-1 (1 cell): TLDF wound-related complications, P 0.042 (logistic regression, the same result as in the RALDF row) instead of 0.061 (univariate).
+- text4-7 (3 cells): quetiapine relapse row, hazard ratio 0.41 (0.26 to 0.65) from the univariate analysis of all 178 patients instead of 0.37 (0.23 to 0.60) from the multivariate analysis of 160 patients (Table 3).
 - text5-6 (2 cells): placebo cardiovascular events 5 patients, myocardial infarction 1 patient (the table also prints episodes: 6 and 2).
 - text4-9 (Group A withdrawn 6), text4-15 (FD series 34 at 6 months), text7-1 (interquartile range 900.00,1200.00): 1 cell each; text4-35 (18 and 11 still in the study at 104 weeks): 2 cells.
 
