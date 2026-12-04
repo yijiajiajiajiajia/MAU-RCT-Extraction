@@ -17,12 +17,13 @@ Not changed: text3-1 journal and text4-16 year, because the article does not pri
 - Sex counts: text4-16, text4-50 (values were in the wrong arm or wrong).
 - Age: text4-14 (two arms swapped), text4-35 (43.7 and 43.3 instead of 'mid-40s'), text4-40 (43.7), text4-50 (ages in the wrong arm), text6-4 (47), text6-7 (58), text6-12 (60.5 and 60.3), text7-1 (65.4 and 65.1).
 
-## Atomic_Outcomes: 124 cells in 9 files
+## Atomic_Outcomes: 127 cells in 10 files
 
 - text5-1 (66 cells): deaths, relative risks, confidence intervals and P values by cause now match Table 3; the women rows use 326 and 323 as the denominator.
 - text4-28 (32 cells): denominators now match the n/N printed in Table 4 (number assessed for each outcome, not the arm size).
 - text4-2 (15 cells): SAS and UKU change at week 48 in the long-acting injection group (-4.44 ± 4.44, -2.28 ± 3.37); SAS change in the oral group (-3.48 ± 4.84), and its mean difference 0.04 emptied because the article does not print one. Prolactin change in the 25 mg (N = 14, -14.4 ± 36.99) and 50 mg (11.51 ± 39.60) subgroups from Table 4; the P value 0.046 on these two rows emptied (it belongs to the whole-group comparison) and the 25 mg row time point set to week 48.
 - text5-15 (4 cells): denominators 61 and 62 for deaths.
+- text4-43 (3 cells): low-dose group relapse row uses about 210 patients; the count 33 emptied because the article prints only 13 per cent.
 - text5-6 (2 cells): placebo cardiovascular events 5 patients, myocardial infarction 1 patient (the table also prints episodes: 6 and 2).
 - text4-9 (Group A withdrawn 6), text4-15 (FD series 34 at 6 months), text7-1 (interquartile range 900.00,1200.00): 1 cell each; text4-35 (18 and 11 still in the study at 104 weeks): 2 cells.
 
