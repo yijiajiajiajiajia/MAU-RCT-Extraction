@@ -11,9 +11,9 @@ Only the cells listed in `corrected_cells.csv` are different from the original. 
 
 Not changed: text3-1 journal and text4-16 year, because the article does not print them.
 
-## Group_Baseline: 53 cells in 16 files
+## Group_Baseline: 52 cells in 15 files
 
-- Arm sizes: text4-2 (LAI analysed 25), text4-9 (Group A 17, male 5), text4-25 (all four arms: size, male, female were in the wrong arm), text4-43 (three arms about 210, not 250), text4-50 (haloperidol 14), text5-6 (placebo analysed 30), text5-7 (199 and 201), text5-8 (placebo analysed 2550).
+- Arm sizes: text4-2 (LAI analysed 25), text4-9 (Group A 17, male 5), text4-25 (all four arms: size, male, female were in the wrong arm), text4-43 (three arms about 210, not 250), text4-50 (haloperidol 14), text5-7 (199 and 201), text5-8 (placebo analysed 2550).
 - Sex counts: text4-16, text4-50 (values were in the wrong arm or wrong).
 - Age: text4-14 (two arms swapped), text4-35 (43.7 and 43.3 instead of 'mid-40s'), text4-40 (43.7), text4-50 (ages in the wrong arm), text6-4 (47), text6-7 (58), text6-12 (60.5 and 60.3), text7-1 (65.4 and 65.1).
 
