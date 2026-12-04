@@ -2,7 +2,7 @@
 
 This folder is a copy of the model extraction results (`Excel File of Results Without Source` in each dataset folder), 95 files in the same dataset folders.
 
-Only the cells listed in `corrected_cells.csv` are different from the original. Each was checked against the article (page images for scanned papers) and set to what the article prints.
+Only the cells listed in `corrected_cells.csv` are different from the original. Each was checked against the article (page images for scanned papers) and set to what the article prints (or emptied when the article does not print a value).
 
 ## Study_Characteristics: 20 cells in 12 files
 
@@ -17,11 +17,11 @@ Not changed: text3-1 journal and text4-16 year, because the article does not pri
 - Sex counts: text4-16, text4-50 (values were in the wrong arm or wrong).
 - Age: text4-14 (two arms swapped), text4-35 (43.7 and 43.3 instead of 'mid-40s'), text4-40 (43.7), text4-50 (ages in the wrong arm), text6-4 (47), text6-7 (58), text6-12 (60.5 and 60.3), text7-1 (65.4 and 65.1).
 
-## Atomic_Outcomes: 113 cells in 9 files
+## Atomic_Outcomes: 116 cells in 9 files
 
 - text5-1 (66 cells): deaths, relative risks, confidence intervals and P values by cause now match Table 3; the women rows use 326 and 323 as the denominator.
 - text4-28 (32 cells): denominators now match the n/N printed in Table 4 (number assessed for each outcome, not the arm size).
-- text4-2 (4 cells): SAS and UKU change at week 48 in the long-acting injection group (-4.44 ± 4.44, -2.28 ± 3.37).
+- text4-2 (7 cells): SAS and UKU change at week 48 in the long-acting injection group (-4.44 ± 4.44, -2.28 ± 3.37); SAS change in the oral group (-3.48 ± 4.84), and its mean difference 0.04 emptied because the article does not print one.
 - text5-15 (4 cells): denominators 61 and 62 for deaths.
 - text5-6 (2 cells): placebo cardiovascular events 5 patients, myocardial infarction 1 patient (the table also prints episodes: 6 and 2).
 - text4-9 (Group A withdrawn 6), text4-15 (FD series 34 at 6 months), text7-1 (interquartile range 900.00,1200.00): 1 cell each; text4-35 (18 and 11 still in the study at 104 weeks): 2 cells.
