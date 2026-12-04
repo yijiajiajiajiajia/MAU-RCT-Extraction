@@ -1,8 +1,16 @@
 # Extraction Results With Corrected Study Info
 
-This folder is a copy of the model extraction results (`Excel File of Results Without Source` in each dataset folder), 95 files in the same dataset folders.
+This folder is a full copy of the model extraction results, in the same dataset folders and the same three formats as the original:
 
-Only the cells listed in `corrected_cells.csv` are different from the original. Each was checked against the article (page images for scanned papers) and set to what the article prints (or emptied when the article does not print a value).
+- `Excel File of Results Without Source` (95 files)
+- `Excel File of Results Including Source` (95 files)
+- `Results in JSON Format` (95 files)
+
+Only the cells listed in `corrected_cells.csv` are different from the original. Each was checked against the article (page images for scanned papers) and set to what the article prints (or emptied when the article does not print a value). The same 239 corrections are made in all three formats; 61 files of each format have no correction and are the same as the original.
+
+In the files with source, the `_source` cell next to a corrected value now starts with `[Corrected]` and says where the article prints the value.
+
+The counts below are per format.
 
 ## Study_Characteristics: 20 cells in 12 files
 
@@ -34,6 +42,11 @@ Not changed: text3-1 journal and text4-16 year, because the article does not pri
 - text5-6 (2 cells): placebo cardiovascular events 5 patients, myocardial infarction 1 patient (the table also prints episodes: 6 and 2).
 - text4-9 (Group A withdrawn 6), text4-15 (FD series 34 at 6 months), text7-1 (interquartile range 900.00,1200.00): 1 cell each; text4-35 (18 and 11 still in the study at 104 weeks): 2 cells.
 
-`corrected_cells.csv` lists every changed cell with the old value, the new value and where it is printed in the article.
+`corrected_cells.csv` lists every changed cell with the old value, the new value and where it is printed in the article. The columns `file`, `sheet` and `cell` point to the Excel file without source; `cell_in_with_source_file` and `path_in_json` point to the same value in the other two formats.
+
+Notes on the three formats:
+
+- The corrections were placed by matching arm name, outcome name and time point, not by row number. For text5-1 the original file with source and the JSON file have one row fewer than the file without source, so the row numbers differ.
+- text4-15 journal: the original file without source had `Acts psychiat. scand. ...`; the original file with source and the JSON file had it empty. All three copies now have `Acta psychiat. scand. (1973), Suppl. 241, 101-118`.
 
 All other sheets, rows and cells are the same as the original model output. The original files are unchanged in their own folders.
