@@ -17,7 +17,7 @@ Not changed: text3-1 journal and text4-16 year, because the article does not pri
 - Sex counts: text4-16, text4-50 (values were in the wrong arm or wrong).
 - Age: text4-14 (two arms swapped), text4-35 (43.7 and 43.3 instead of 'mid-40s'), text4-40 (43.7), text4-50 (ages in the wrong arm), text6-4 (47), text6-7 (58), text6-12 (60.5 and 60.3), text7-1 (65.4 and 65.1).
 
-## Atomic_Outcomes: 166 cells in 17 files
+## Atomic_Outcomes: 167 cells in 17 files
 
 - text5-1 (66 cells): deaths, relative risks, confidence intervals and P values by cause now match Table 3; the women rows use 326 and 323 as the denominator.
 - text4-28 (32 cells): denominators now match the n/N printed in Table 4 (number assessed for each outcome, not the arm size).
@@ -30,7 +30,7 @@ Not changed: text3-1 journal and text4-16 year, because the article does not pri
 - text4-29 (1 cell): olanzapine discontinuation due to adverse event, P 0.26 (overall for the three groups) instead of 0.13 (olanzapine vs risperidone).
 - text4-32 (4 cells): weight gain of at least 7% uses the printed safety population (104 and 102) as the denominator; 95 and 92 are not printed in the article.
 - text4-13 (3 cells): quetiapine fasting glucose row now holds the change at the LOCF endpoint (-0.06 ± 1.08) that its P value 0.228 belongs to; the time point label is changed from baseline to the endpoint.
-- text4-25 (16 cells): relapse rows use the arm sizes of Table 1 (Drug Alone 97, Placebo Alone 87, Placebo + MRT 95). The model output has fewer relapse rows than the gold standard, so the rows were matched by arm and time window.
+- text4-25 (17 cells): relapse rows use the arm sizes of Table 1 (Drug Alone 97, Placebo Alone 87, Placebo + MRT 95). The model output has fewer relapse rows than the gold standard, so the rows were matched by arm and time window. The relapse count 31 in the Drug Alone row is emptied because the article prints only relapse percentages, not the number of patients.
 - text5-6 (2 cells): placebo cardiovascular events 5 patients, myocardial infarction 1 patient (the table also prints episodes: 6 and 2).
 - text4-9 (Group A withdrawn 6), text4-15 (FD series 34 at 6 months), text7-1 (interquartile range 900.00,1200.00): 1 cell each; text4-35 (18 and 11 still in the study at 104 weeks): 2 cells.
 
