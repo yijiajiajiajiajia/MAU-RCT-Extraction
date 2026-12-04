@@ -17,6 +17,15 @@ Not changed: text3-1 journal and text4-16 year, because the article does not pri
 - Sex counts: text4-16, text4-50 (values were in the wrong arm or wrong).
 - Age: text4-14 (two arms swapped), text4-35 (43.7 and 43.3 instead of 'mid-40s'), text4-40 (43.7), text4-50 (ages in the wrong arm), text6-4 (47), text6-7 (58), text6-12 (60.5 and 60.3), text7-1 (65.4 and 65.1).
 
+## Atomic_Outcomes: 99 cells in 9 files
+
+- text5-1 (61 cells): deaths, relative risks, confidence intervals and P values by cause now match Table 3; the women rows use 326 and 323 as the denominator.
+- text4-28 (24 cells): denominators now match the n/N printed in Table 4 (number assessed for each outcome, not the arm size).
+- text4-2 (4 cells): SAS and UKU change at week 48 in the long-acting injection group (-4.44 ± 4.44, -2.28 ± 3.37).
+- text5-15 (4 cells): denominators 61 and 62 for deaths.
+- text5-6 (2 cells): placebo cardiovascular events 5 patients, myocardial infarction 1 patient (the table also prints episodes: 6 and 2).
+- text4-9 (Group A withdrawn 6), text4-15 (FD series 34 at 6 months), text4-35 (risperidone 18 at 104 weeks), text7-1 (interquartile range 900.00,1200.00): 1 cell each.
+
 `corrected_cells.csv` lists every changed cell with the old value, the new value and where it is printed in the article.
 
 All other sheets, rows and cells are the same as the original model output. The original files are unchanged in their own folders.
