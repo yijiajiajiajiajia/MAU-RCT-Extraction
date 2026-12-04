@@ -6,7 +6,7 @@ This folder is a full copy of the model extraction results, in the same dataset 
 - `Excel File of Results Including Source` (95 files)
 - `Results in JSON Format` (95 files)
 
-Only the cells listed in `corrected_cells.csv` are different from the original. Each was checked against the article (page images for scanned papers) and set to what the article prints (or emptied when the article does not print a value). The same 249 corrections are made in all three formats (one of them has no place in the JSON file, see the notes); the files without a correction are the same as the original.
+Only the cells listed in `corrected_cells.csv` are different from the original. Each was checked against the article (page images for scanned papers) and set to what the article prints (or emptied when the article does not print a value). The same 252 corrections are made in all three formats (one of them has no place in the JSON file, see the notes); the files without a correction are the same as the original.
 
 In the files with source, the `_source` cell next to a corrected value now starts with `[Corrected]` and says where the article prints the value.
 
@@ -25,7 +25,7 @@ Not changed: text3-1 journal and text4-16 year, because the article does not pri
 - Sex counts: text4-16, text4-50 (values were in the wrong arm or wrong).
 - Age: text4-14 (two arms swapped), text4-35 (43.7 and 43.3 instead of 'mid-40s'), text4-40 (43.7), text4-50 (ages in the wrong arm), text6-4 (47), text6-7 (58), text6-12 (60.5 and 60.3), text7-1 (65.4 and 65.1).
 
-## Atomic_Outcomes: 177 cells in 19 files
+## Atomic_Outcomes: 180 cells in 19 files
 
 - text5-1 (66 cells): deaths, relative risks, confidence intervals and P values by cause now match Table 3; the women rows use 326 and 323 as the denominator.
 - text4-28 (32 cells): denominators now match the n/N printed in Table 4 (number assessed for each outcome, not the arm size).
@@ -33,7 +33,7 @@ Not changed: text3-1 journal and text4-16 year, because the article does not pri
 - text5-15 (4 cells): denominators 61 and 62 for deaths.
 - text4-43 (3 cells): low-dose group relapse row uses about 210 patients; the count 33 emptied because the article prints only 13 per cent.
 - text4-18 (9 cells): flupenthixol tremor at week 14 is 7, not 1 (Table 4; the four time points are kept in one cell as 5, 7, 5, 5). The denominator of the four side-effect rows is 32 (Table 4, n = 32), not 16.
-- text4-45 (4 cells): time to relapse row holds the printed 25% quantile 111 days (lower limit 26, upper limit not estimable); the hazard ratio 0.191 emptied because the article prints 5.23 (2.96, 9.25) for the reverse comparison.
+- text4-45 (7 cells): time to relapse row holds the printed 25% quantile 111 days (lower limit 26, upper limit not estimable); the hazard ratio 0.191 emptied because the article prints 5.23 (2.96, 9.25) for the reverse comparison. The row with 4 patients with prolactin-related TEAEs is for the run-in and stabilization phases (201 patients), so the denominator and the time point are changed from the double-blind phase (64 patients).
 - text6-6 (2 cells): conventional group all-cause mortality, effect size 6 with type risk reduction (%), as printed in the abstract (6% lower, -10 to 20).
 - text4-29 (1 cell): olanzapine discontinuation due to adverse event, P 0.26 (overall for the three groups) instead of 0.13 (olanzapine vs risperidone).
 - text4-32 (4 cells): weight gain of at least 7% uses the printed safety population (104 and 102) as the denominator; 95 and 92 are not printed in the article.
