@@ -70,7 +70,7 @@
           "p_value": null,
           "outcome_role": "secondary",
           "time_point_role": "followup",
-          "followup_weeks": "24, 44",
+          "followup_weeks": 48,
           "higher_is_better": false
         },
         {
